@@ -1,5 +1,13 @@
 # Factory Brain - Full-Stack AI Operations Layer for Connected Factory
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-silver--kitten--ae4724.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://silver-kitten-ae4724.netlify.app/)
+
+## Live Demo
+
+**[Open Factory Brain Live Demo](https://silver-kitten-ae4724.netlify.app/)** — https://silver-kitten-ae4724.netlify.app/
+
+---
+
 **Merged project: Backend (FastAPI + LangGraph) + Frontend (React + Vite) serving as single deployable system.**
 
 Backend ingests sensor streams (SECOM, TURBO, BOSCH), detects anomalies/degradation/defects, and hands alerts to a LangGraph multi-agent system (Monitor, Diagnosis [RAG], Planner, Action, Supervisor) that diagnoses root cause using RAG over technical manuals, plans response, generates repair instructions, and opens tickets. Every decision is explainable with reasoning trace and citations. High-risk actions require human approval.
